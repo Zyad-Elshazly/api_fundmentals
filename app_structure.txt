@@ -1,0 +1,13 @@
+my_ml_api/
+├── app/
+│   ├── __init__.py
+│   ├── main.py              # FastAPI app entry point
+│   ├── database.py          # DB connection & session
+│   ├── models.py            # SQLAlchemy table models
+│   ├── schemas.py           # Pydantic validation schemas
+│   ├── crud.py              # DB operations (Create, Read, Update, Delete)
+│   └── routers/
+│       ├── __init__.py
+│       └── predictions.py   # Your endpoint routes
+├── .env                     # DB credentials (never commit this)
+└── requirements.txt

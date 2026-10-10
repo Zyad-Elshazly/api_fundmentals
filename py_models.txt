@@ -1,0 +1,17 @@
+from pydantic import BaseModel
+from typing import Optional
+from typing import Annotated
+
+## Authentication steps
+
+### create pydantic model for user authentication
+
+class user(BaseModel):
+    
+    username: str
+    email: str | None = None
+    full_name: str | None = None
+    disabled: bool | None = None
+
+class UserInDB(user):
+    hashed_password: str

@@ -1,0 +1,20 @@
+from sqlalchemy.ext.declarative import declarative_base
+from sqlalchemy import Column,Integer,Float,String,Boolean,VARCHAR
+
+base = declarative_base()
+
+
+class verify(base):
+
+    __tablename__ = "author"
+
+    user_id = Column(Integer,primary_key=True)
+
+    username = Column(VARCHAR(100),primary_key=False)
+    password = Column(VARCHAR(50),primary_key=False)
+    email = Column(VARCHAR(100),nullable=False)
+    full_name = Column(VARCHAR(150),nullable=True)
+    disabled = Column(Boolean,nullable=True)
+
+
+
